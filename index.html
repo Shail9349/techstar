@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TechStar Electronics – Your Local Gadget Hub | Indore</title>
+  <meta name="description" content="TechStar Electronics – Quality Electronics, Best Prices, Trusted Since 2015. Mobile Phones, Laptops, Audio, Accessories in Vijay Nagar, Indore."/>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- ════════════════ NAVBAR ════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-brand">
+        <span class="brand-icon"><i class="fa-solid fa-bolt"></i></span>
+        <span class="brand-text">Tech<strong>Star</strong></span>
+      </a>
+
+      <div class="nav-search" id="navSearch">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="searchInput" placeholder="Search products…" autocomplete="off"/>
+        <div class="search-dropdown" id="searchDropdown"></div>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"      class="nl active">Home</a></li>
+        <li><a href="#products"  class="nl">Products</a></li>
+        <li><a href="#offers"    class="nl">Offers</a></li>
+        <li><a href="#contact"   class="nl">Contact</a></li>
+        <li><a href="#contact"   class="nl nav-cta">Get Quote</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ════════════════ HERO ════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-glow hero-glow-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="sale-badge reveal-up">
+          <i class="fa-solid fa-tags"></i> Summer Sale &nbsp;—&nbsp; Up to <strong>40% Off</strong>
+        </div>
+        <h1 class="hero-title reveal-up delay-1">
+          Your Local<br/><span class="gradient-text">Gadget Hub</span><br/>in Indore
+        </h1>
+        <p class="hero-sub reveal-up delay-2">
+          Quality Electronics · Best Prices · Trusted Since 2015<br/>
+          Mobile Phones, Laptops, Audio &amp; Smart Home in Vijay Nagar
+        </p>
+        <div class="hero-ctas reveal-up delay-3">
+          <a href="#products" class="btn btn-primary"><i class="fa-solid fa-store"></i> Shop Now</a>
+          <a href="#offers"   class="btn btn-ghost"><i class="fa-solid fa-fire"></i> View Offers</a>
+        </div>
+        <div class="hero-trust reveal-up delay-4">
+          <div class="trust-item"><i class="fa-solid fa-shield-halved"></i><span>1 Year Warranty</span></div>
+          <div class="trust-sep"></div>
+          <div class="trust-item"><i class="fa-solid fa-truck-fast"></i><span>Free Delivery</span></div>
+          <div class="trust-sep"></div>
+          <div class="trust-item"><i class="fa-solid fa-headset"></i><span>24/7 Support</span></div>
+        </div>
+      </div>
+      <div class="hero-right reveal-right">
+        <div class="hero-device-card">
+          <img src="https://picsum.photos/480/480?random=10" alt="Featured Product"/>
+          <div class="hero-device-badge">
+            <span class="hdb-label">New Arrival</span>
+            <span class="hdb-price">₹79,999</span>
+          </div>
+          <div class="hero-device-tag">MacBook Air M3</div>
+        </div>
+        <div class="hero-floating-card hfc-1 reveal-up delay-2">
+          <i class="fa-solid fa-star"></i>
+          <div><strong>4.9/5</strong><span>2,400+ Reviews</span></div>
+        </div>
+        <div class="hero-floating-card hfc-2 reveal-up delay-3">
+          <i class="fa-solid fa-circle-check"></i>
+          <div><strong>GST Invoice</strong><span>Available</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-marquee">
+      <div class="marquee-track">
+        <span>📱 iPhone 15 Series</span><span>💻 MacBook Air M3</span><span>🎧 Sony WH-1000XM5</span>
+        <span>⌚ BoAt Smartwatch</span><span>📺 Samsung 4K TV</span><span>🔊 JBL Speakers</span>
+        <span>📱 iPhone 15 Series</span><span>💻 MacBook Air M3</span><span>🎧 Sony WH-1000XM5</span>
+        <span>⌚ BoAt Smartwatch</span><span>📺 Samsung 4K TV</span><span>🔊 JBL Speakers</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ CATEGORIES ════════════════ -->
+  <section class="categories section" id="categories">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <p class="sec-label">Browse By Category</p>
+        <h2 class="sec-title">What Are You <span>Looking For?</span></h2>
+      </div>
+      <div class="cat-grid">
+        <a href="#products" class="cat-card reveal-up delay-1">
+          <div class="cat-icon-wrap" style="--cat-color:#00a6fb;">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+          </div>
+          <h3>Smartphones</h3>
+          <p>iPhone, Samsung, OnePlus & more</p>
+          <span class="cat-link">Shop Now <i class="fa-solid fa-arrow-right"></i></span>
+          <div class="cat-count">120+ Products</div>
+        </a>
+        <a href="#products" class="cat-card reveal-up delay-2">
+          <div class="cat-icon-wrap" style="--cat-color:#7c3aed;">
+            <i class="fa-solid fa-laptop"></i>
+          </div>
+          <h3>Laptops</h3>
+          <p>MacBook, Dell, HP, Lenovo</p>
+          <span class="cat-link">Shop Now <i class="fa-solid fa-arrow-right"></i></span>
+          <div class="cat-count">85+ Products</div>
+        </a>
+        <a href="#products" class="cat-card reveal-up delay-3">
+          <div class="cat-icon-wrap" style="--cat-color:#059669;">
+            <i class="fa-solid fa-headphones"></i>
+          </div>
+          <h3>Audio Devices</h3>
+          <p>Headphones, Earbuds, Speakers</p>
+          <span class="cat-link">Shop Now <i class="fa-solid fa-arrow-right"></i></span>
+          <div class="cat-count">200+ Products</div>
+        </a>
+        <a href="#products" class="cat-card reveal-up delay-4">
+          <div class="cat-icon-wrap" style="--cat-color:#dc2626;">
+            <i class="fa-solid fa-plug"></i>
+          </div>
+          <h3>Accessories</h3>
+          <p>Cases, Chargers, Cables & more</p>
+          <span class="cat-link">Shop Now <i class="fa-solid fa-arrow-right"></i></span>
+          <div class="cat-count">500+ Products</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ BEST SELLING PRODUCTS ════════════════ -->
+  <section class="products section" id="products">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <p class="sec-label">Top Picks</p>
+        <h2 class="sec-title">Best <span>Selling Products</span></h2>
+        <p class="sec-sub">Handpicked by our experts — most loved by Indore customers</p>
+      </div>
+      <div class="products-grid" id="productsGrid">
+
+        <div class="prod-card reveal-up delay-1" data-name="iPhone 15">
+          <div class="prod-img-wrap">
+            <img src="https://picsum.photos/300/220?random=21" alt="iPhone 15"/>
+            <div class="prod-badge badge-hot">🔥 Hot</div>
+            <div class="prod-discount">-22%</div>
+            <div class="prod-actions">
+              <button class="prod-action-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+              <button class="prod-action-btn" title="Quick View" onclick="quickView('iPhone 15','₹79,999')"><i class="fa-regular fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="prod-body">
+            <p class="prod-brand">Apple</p>
+            <h3 class="prod-name">iPhone 15 (128GB, Black)</h3>
+            <div class="prod-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+              <span>(312 reviews)</span>
+            </div>
+            <div class="prod-pricing">
+              <span class="prod-price">₹79,999</span>
+              <span class="prod-original">₹1,02,900</span>
+            </div>
+            <p class="prod-warranty"><i class="fa-solid fa-shield-halved"></i> 1 Year Warranty &nbsp;|&nbsp; GST Invoice</p>
+            <button class="btn btn-primary btn-cart" onclick="addToCart('iPhone 15', '₹79,999')">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="prod-card reveal-up delay-2" data-name="MacBook Air">
+          <div class="prod-img-wrap">
+            <img src="https://picsum.photos/300/220?random=22" alt="MacBook Air"/>
+            <div class="prod-badge badge-new">✨ New</div>
+            <div class="prod-discount">-15%</div>
+            <div class="prod-actions">
+              <button class="prod-action-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+              <button class="prod-action-btn" title="Quick View" onclick="quickView('MacBook Air M3','₹1,14,900')"><i class="fa-regular fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="prod-body">
+            <p class="prod-brand">Apple</p>
+            <h3 class="prod-name">MacBook Air M3 (8GB, 256GB)</h3>
+            <div class="prod-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <span>(178 reviews)</span>
+            </div>
+            <div class="prod-pricing">
+              <span class="prod-price">₹1,14,900</span>
+              <span class="prod-original">₹1,34,900</span>
+            </div>
+            <p class="prod-warranty"><i class="fa-solid fa-shield-halved"></i> 1 Year Warranty &nbsp;|&nbsp; GST Invoice</p>
+            <button class="btn btn-primary btn-cart" onclick="addToCart('MacBook Air M3', '₹1,14,900')">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="prod-card reveal-up delay-3" data-name="Sony Headphones">
+          <div class="prod-img-wrap">
+            <img src="https://picsum.photos/300/220?random=23" alt="Sony Headphones"/>
+            <div class="prod-badge badge-sale">🏷 Sale</div>
+            <div class="prod-discount">-35%</div>
+            <div class="prod-actions">
+              <button class="prod-action-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+              <button class="prod-action-btn" title="Quick View" onclick="quickView('Sony WH-1000XM5','₹19,990')"><i class="fa-regular fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="prod-body">
+            <p class="prod-brand">Sony</p>
+            <h3 class="prod-name">WH-1000XM5 Wireless Headphones</h3>
+            <div class="prod-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <span>(524 reviews)</span>
+            </div>
+            <div class="prod-pricing">
+              <span class="prod-price">₹19,990</span>
+              <span class="prod-original">₹30,990</span>
+            </div>
+            <p class="prod-warranty"><i class="fa-solid fa-shield-halved"></i> 1 Year Warranty &nbsp;|&nbsp; GST Invoice</p>
+            <button class="btn btn-primary btn-cart" onclick="addToCart('Sony WH-1000XM5', '₹19,990')">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="prod-card reveal-up delay-4" data-name="BoAt Smartwatch">
+          <div class="prod-img-wrap">
+            <img src="https://picsum.photos/300/220?random=24" alt="BoAt Smartwatch"/>
+            <div class="prod-badge badge-hot">⚡ Trending</div>
+            <div class="prod-discount">-40%</div>
+            <div class="prod-actions">
+              <button class="prod-action-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+              <button class="prod-action-btn" title="Quick View" onclick="quickView('BoAt Wave Pro','₹2,499')"><i class="fa-regular fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="prod-body">
+            <p class="prod-brand">BoAt</p>
+            <h3 class="prod-name">Wave Pro Smartwatch (Black)</h3>
+            <div class="prod-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+              <span>(891 reviews)</span>
+            </div>
+            <div class="prod-pricing">
+              <span class="prod-price">₹2,499</span>
+              <span class="prod-original">₹4,199</span>
+            </div>
+            <p class="prod-warranty"><i class="fa-solid fa-shield-halved"></i> 1 Year Warranty &nbsp;|&nbsp; GST Invoice</p>
+            <button class="btn btn-primary btn-cart" onclick="addToCart('BoAt Wave Pro', '₹2,499')">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+      </div>
+      <!-- No results -->
+      <div class="no-results" id="noResults" style="display:none;">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <p>No products found. Try a different search term.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ WHY CHOOSE US ════════════════ -->
+  <section class="why-us section" id="why-us">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <p class="sec-label">Why TechStar</p>
+        <h2 class="sec-title">We're Different <span>Here's How</span></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal-up delay-1">
+          <div class="why-icon-wrap"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3>Free Delivery</h3>
+          <p>Free home delivery within Indore on all orders above ₹999. Same-day delivery available.</p>
+          <div class="why-card-accent"></div>
+        </div>
+        <div class="why-card reveal-up delay-2">
+          <div class="why-icon-wrap"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>1 Year Warranty</h3>
+          <p>Every product sold at TechStar comes with a full 1-year manufacturer warranty. No questions asked.</p>
+          <div class="why-card-accent"></div>
+        </div>
+        <div class="why-card reveal-up delay-3">
+          <div class="why-icon-wrap"><i class="fa-solid fa-tag"></i></div>
+          <h3>Best Price Guarantee</h3>
+          <p>Found it cheaper elsewhere? Show us and we'll match the price. We guarantee the lowest in Indore.</p>
+          <div class="why-card-accent"></div>
+        </div>
+        <div class="why-card reveal-up delay-4">
+          <div class="why-icon-wrap"><i class="fa-solid fa-headset"></i></div>
+          <h3>24/7 Support</h3>
+          <p>Round-the-clock customer support via WhatsApp, call, or email. We're always here for you.</p>
+          <div class="why-card-accent"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ OFFER BANNER ════════════════ -->
+  <section class="offer-banner section" id="offers">
+    <div class="offer-bg-glow"></div>
+    <div class="container">
+      <div class="offer-inner reveal-up">
+        <div class="offer-left">
+          <span class="offer-eyebrow"><i class="fa-solid fa-bolt"></i> Limited Time Deal</span>
+          <h2 class="offer-title">End of Season<br/><span>Mega Sale</span></h2>
+          <p class="offer-sub">Up to 40% off on all premium electronics. Stock limited — don't miss out!</p>
+          <div class="offer-highlights">
+            <span><i class="fa-solid fa-check"></i> No Cost EMI Available</span>
+            <span><i class="fa-solid fa-check"></i> Exchange Offer</span>
+            <span><i class="fa-solid fa-check"></i> Instant GST Invoice</span>
+          </div>
+          <a href="#products" class="btn btn-offer">Grab the Deal <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="offer-right">
+          <p class="countdown-label">Offer Ends In:</p>
+          <div class="countdown" id="countdown">
+            <div class="cd-block"><span id="cd-days">00</span><label>Days</label></div>
+            <div class="cd-sep">:</div>
+            <div class="cd-block"><span id="cd-hours">00</span><label>Hours</label></div>
+            <div class="cd-sep">:</div>
+            <div class="cd-block"><span id="cd-mins">00</span><label>Mins</label></div>
+            <div class="cd-sep">:</div>
+            <div class="cd-block"><span id="cd-secs">00</span><label>Secs</label></div>
+          </div>
+          <div class="offer-img-wrap">
+            <img src="https://picsum.photos/320/260?random=30" alt="Sale Products"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ REVIEWS ════════════════ -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <p class="sec-label">Customer Stories</p>
+        <h2 class="sec-title">What Indore <span>Says About Us</span></h2>
+      </div>
+      <div class="reviews-grid">
+
+        <div class="review-card reveal-up delay-1">
+          <div class="review-top">
+            <div class="review-avatar">
+              <img src="https://randomuser.me/api/portraits/men/35.jpg" alt="Aryan Sharma"/>
+            </div>
+            <div class="review-info">
+              <strong>Aryan Sharma</strong>
+              <span>Vijay Nagar, Indore</span>
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+            <div class="review-verified"><i class="fa-solid fa-circle-check"></i> Verified</div>
+          </div>
+          <p class="review-text">"Bought my iPhone 15 from TechStar last month — got a genuine product with GST invoice at a price lower than Amazon. The staff was super helpful in setting it up. Will definitely buy my next laptop here too!"</p>
+          <div class="review-meta">
+            <span><i class="fa-solid fa-box"></i> iPhone 15</span>
+            <span class="review-date">March 2024</span>
+          </div>
+        </div>
+
+        <div class="review-card review-featured reveal-up delay-2">
+          <div class="review-top">
+            <div class="review-avatar">
+              <img src="https://randomuser.me/api/portraits/women/47.jpg" alt="Priya Malhotra"/>
+            </div>
+            <div class="review-info">
+              <strong>Priya Malhotra</strong>
+              <span>Palasia, Indore</span>
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+            <div class="review-verified"><i class="fa-solid fa-circle-check"></i> Verified</div>
+          </div>
+          <p class="review-text">"Absolutely love TechStar! Got my Sony headphones during the Diwali sale — saved almost ₹8,000 compared to other stores. The warranty service is excellent. Had a minor issue and they resolved it within 48 hours with a free replacement. Best electronics shop in Indore, no doubt!"</p>
+          <div class="review-meta">
+            <span><i class="fa-solid fa-box"></i> Sony WH-1000XM5</span>
+            <span class="review-date">February 2024</span>
+          </div>
+        </div>
+
+        <div class="review-card reveal-up delay-3">
+          <div class="review-top">
+            <div class="review-avatar">
+              <img src="https://randomuser.me/api/portraits/men/62.jpg" alt="Rohit Joshi"/>
+            </div>
+            <div class="review-info">
+              <strong>Rohit Joshi</strong>
+              <span>Scheme 54, Indore</span>
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+              </div>
+            </div>
+            <div class="review-verified"><i class="fa-solid fa-circle-check"></i> Verified</div>
+          </div>
+          <p class="review-text">"Purchased a MacBook Air M3 for my office work. The team helped me choose the right configuration and even offered a no-cost EMI on my card. Delivery was same day and packaging was perfect. Highly recommend TechStar for anyone looking for genuine products!"</p>
+          <div class="review-meta">
+            <span><i class="fa-solid fa-box"></i> MacBook Air M3</span>
+            <span class="review-date">April 2024</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Rating summary bar -->
+      <div class="rating-summary reveal-up">
+        <div class="rs-score">
+          <span class="rs-big">4.9</span>
+          <div class="rs-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+          <span class="rs-count">Based on 1,800+ Reviews</span>
+        </div>
+        <div class="rs-bars">
+          <div class="rs-bar-row"><span>5 ★</span><div class="rs-bar"><div style="width:82%"></div></div><span>82%</span></div>
+          <div class="rs-bar-row"><span>4 ★</span><div class="rs-bar"><div style="width:11%"></div></div><span>11%</span></div>
+          <div class="rs-bar-row"><span>3 ★</span><div class="rs-bar"><div style="width:5%"></div></div><span>5%</span></div>
+          <div class="rs-bar-row"><span>2 ★</span><div class="rs-bar"><div style="width:1%"></div></div><span>1%</span></div>
+          <div class="rs-bar-row"><span>1 ★</span><div class="rs-bar"><div style="width:1%"></div></div><span>1%</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ CONTACT ════════════════ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <p class="sec-label">Get In Touch</p>
+        <h2 class="sec-title">Visit Us or <span>Drop a Message</span></h2>
+      </div>
+      <div class="contact-grid">
+
+        <!-- Form -->
+        <div class="contact-form-box reveal-left">
+          <h3>Send Us a Message</h3>
+          <form id="contactForm" novalidate>
+            <div class="cf-row">
+              <div class="cf-group">
+                <label>Your Name *</label>
+                <input type="text" id="cfName" placeholder="Full name"/>
+                <span class="cf-error" id="cfNameErr"></span>
+              </div>
+              <div class="cf-group">
+                <label>Email *</label>
+                <input type="email" id="cfEmail" placeholder="you@email.com"/>
+                <span class="cf-error" id="cfEmailErr"></span>
+              </div>
+            </div>
+            <div class="cf-group">
+              <label>Phone *</label>
+              <input type="tel" id="cfPhone" placeholder="+91 XXXXX XXXXX"/>
+              <span class="cf-error" id="cfPhoneErr"></span>
+            </div>
+            <div class="cf-group">
+              <label>Message *</label>
+              <textarea id="cfMessage" rows="4" placeholder="Ask about a product, price, or availability…"></textarea>
+              <span class="cf-error" id="cfMsgErr"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="cfSubmit">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+          <div class="cf-success" id="cfSuccess">
+            <i class="fa-solid fa-circle-check"></i>
+            <h4>Message Sent!</h4>
+            <p>We'll get back to you within 30 minutes during business hours.</p>
+          </div>
+        </div>
+
+        <!-- Info + Map -->
+        <div class="contact-info-box reveal-right">
+          <div class="contact-details">
+            <div class="cd-item">
+              <div class="cd-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <strong>Store Location</strong>
+                <span>Shop 12, Vijay Nagar Square,<br/>Indore – 452001, M.P.</span>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <strong>Call / WhatsApp</strong>
+                <span><a href="tel:+919988766554">+91-99887 66554</a></span>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <span><a href="mailto:support@techstar.com">support@techstar.com</a></span>
+              </div>
+            </div>
+            <div class="cd-item">
+              <div class="cd-icon"><i class="fa-solid fa-clock"></i></div>
+              <div>
+                <strong>Store Hours</strong>
+                <span>Mon–Sun: 10:00 AM – 9:00 PM</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-frame">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3679.5!2d75.8912!3d22.7196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fd0f2c7bd7a1%3A0x1f!2sVijay%20Nagar%2C%20Indore%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1"
+              width="100%" height="180" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="TechStar Location">
+            </iframe>
+          </div>
+
+          <div class="contact-social">
+            <a href="#" class="soc-btn soc-fb" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="soc-btn soc-ig" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/919988766554" class="soc-btn soc-wa" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" class="soc-btn soc-yt" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ FOOTER ════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <div class="footer-brand-col">
+            <a href="#home" class="nav-brand" style="margin-bottom:1rem;display:inline-flex;">
+              <span class="brand-icon"><i class="fa-solid fa-bolt"></i></span>
+              <span class="brand-text">Tech<strong>Star</strong></span>
+            </a>
+            <p>Your trusted local electronics partner in Indore since 2015. Quality products, genuine warranty, best prices.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://wa.me/919988766554" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+              <li><a href="#products"><i class="fa-solid fa-chevron-right"></i> Products</a></li>
+              <li><a href="#offers"><i class="fa-solid fa-chevron-right"></i> Offers</a></li>
+              <li><a href="#reviews"><i class="fa-solid fa-chevron-right"></i> Reviews</a></li>
+              <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Categories</h4>
+            <ul>
+              <li><a href="#products"><i class="fa-solid fa-chevron-right"></i> Smartphones</a></li>
+              <li><a href="#products"><i class="fa-solid fa-chevron-right"></i> Laptops</a></li>
+              <li><a href="#products"><i class="fa-solid fa-chevron-right"></i> Audio Devices</a></li>
+              <li><a href="#products"><i class="fa-solid fa-chevron-right"></i> Accessories</a></li>
+              <li><a href="#products"><i class="fa-solid fa-chevron-right"></i> Smart Home</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p style="font-size:.85rem;color:var(--text-muted);margin-bottom:1rem;">Get exclusive deals & offers straight to your inbox!</p>
+            <div class="newsletter-form">
+              <input type="email" id="nlEmail" placeholder="Enter your email"/>
+              <button onclick="subscribeNewsletter()" class="btn btn-primary nl-btn">Subscribe</button>
+            </div>
+            <p class="nl-note"><i class="fa-solid fa-lock"></i> No spam, unsubscribe anytime</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="fb-inner">
+          <p>© <span id="fyear"></span> TechStar Electronics. All rights reserved. &nbsp;|&nbsp; GST: 23XXXXX1234Z5 &nbsp;|&nbsp; Made with <i class="fa-solid fa-heart" style="color:#ef4444"></i> in Indore</p>
+          <p class="fb-time" id="fbTime"></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919988766554" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wa-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Quick View Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-price" id="modalPrice"></p>
+      <p>This product is available in-store at TechStar Electronics, Vijay Nagar, Indore.<br/>Call <strong>+91-99887 66554</strong> or visit us for the best deal!</p>
+      <button class="btn btn-primary" onclick="closeModal()">Got It!</button>
+    </div>
+  </div>
+
+  <!-- Cart Toast -->
+  <div class="cart-toast" id="cartToast">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="cartToastMsg">Added to cart!</span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
